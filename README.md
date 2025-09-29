@@ -1,16 +1,20 @@
-## Hi there 👋
+# Patrick S. Maalouf | Aspiring Data Analyst
 
-<!--
-**PatrickMaalouf/PatrickMaalouf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! I'm a Technical Analyst and soon-to-be Computer Science graduate with a passion for turning raw data into actionable insights. This is my GitHub portfolio, where I document my journey in data analysis.
 
-Here are some ideas to get you started:
+- 🎓 **Education:** Bachelor's in Computer Science (Expected 2025)
+- 📜 **Certifications:** Google Data Analytics Professional Certificate
+- 💻 **Currently:** Technical Analyst at Sopra Banking Software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Skills
+- **Data Analysis:** Statistical Analysis, Data Cleaning & Validation, Data Visualization (Tableau, Power BI), EDA
+- **Technical Proficiencies:** SQL, Python (Pandas), R, Databases (MySQL), Advanced Excel, Jira
+- **Languages:** Fluent in English, French, and Arabic
+
+---
+
+📫 **How to reach me:**
+- **LinkedIn:** www.linkedin.com/in/patrick-maalouf-3a0374195
+- **Email:** patrick.maalouf2@gmail.com
