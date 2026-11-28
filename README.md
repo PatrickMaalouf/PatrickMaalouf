@@ -27,7 +27,7 @@ My goal is to become a COBOL developer on legacy and mainframe. This GitHub is w
 - BSc Computer Science, AUL (2026)
 - Google Data Analytics and Google AI Professional Certificates
 - Arabic · English · French
-- Open to relocation (France, Belgium, Switzerland)
+- Open to relocation 
 
 ## Contact
 
